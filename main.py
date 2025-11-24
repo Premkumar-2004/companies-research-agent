@@ -27,7 +27,7 @@ TABLE_NAME = 'Automagic'
 
 LIMIT = 100
 
-gpt = guidance.llms.OpenAI(model="gpt-4", token=OPEN_AI_KEY)
+gpt = guidance.models.OpenAI("gpt-4.1", api_key=OPEN_AI_KEY)
 guidance.llm = gpt
 
 logger = setup_log('companies')
